@@ -1,0 +1,296 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 18.0px Helvetica; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 18.0px Helvetica; -webkit-text-stroke: #000000; min-height: 22.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="en"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta http-equiv="X-UA-Compatible" content="IE=edge"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, user-scalable=no"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;title&gt;FMBend&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1">&lt;!--<span class="Apple-converted-space">     </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>LINK TO TONE.JS--&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script src="https://tonejs.github.io/build/Tone.js"&gt;&lt;/script&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!--LINK TO JOSEFIN SANS FONT--&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100&amp;display=swap" rel="stylesheet"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- LINK TO CSS FILES --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;link href="/header/header.css" rel="stylesheet" type="text/css"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>body {background-color: black; overflow: "none";}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.button {display: block; padding-right: 0px; width: 90vw; height: 12vh; margin: 2vh; border-radius: 10px; background-color: hsl(106, 92%, 38%);}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.button1 {display: block; padding-right: 0px; width: 77.16vw; height: 20.3vh; margin: 2vh; border-radius: 10px; background-color: yellow;}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.button2 {display: block; padding-right: 0px; width: 81.23vw; height: 20.3vh; margin: 2vh; border-radius: 10px; background-color: gold;}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.button3 {display: block; padding-right: 0px; width: 85.5vw; height: 20.3vh; margin: 2vh; border-radius: 10px; background-color: orange;}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.button4 {display: block; padding-right: 0px; width: 90vw; height: 20.3vh; margin: 2vh; border-radius: 10px; background-color: dark orange;}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.indicatorDot{display: block; width: 30px;height: 30px;background-color: grey;border-radius: 50%;position:fixed;z-index: 5;}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.permsbutton{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: absolute;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>top: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>right: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 100vw;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 100vh;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: black;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.init{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: white;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-align: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-top: 45vh;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size:30px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.noselect {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>-webkit-touch-callout: none; /* iOS Safari */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>-webkit-user-select: none; /* Safari */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>-khtml-user-select: none; /* Konqueror HTML */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>-moz-user-select: none; /* Old versions of Firefox */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>-ms-user-select: none; /* Internet Explorer/Edge */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>user-select: none; /* Non-prefixed version, currently supported by Chrome, Edge, Opera and Firefox */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script&gt;<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var px = 50; // Position x and y</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var py = 50;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var vx = 0.0; // Velocity x and y</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var vy = 0.0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var updateRate = 1/60; //Sensor refresh rate</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var sensitivity = 3;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var height = window.innerHeight;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var width = window.innerWidth;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>console.log("Height = " + height);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>console.log("Width = " + width);</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function sense(num) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>sensitivity = num;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function clicked() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById("permsbutton").style.display = "none";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>console.log("CLICKED");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (Tone.context.state !== 'running') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>Tone.context.resume();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>Tone.start();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>Tone.start();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>getAccel();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>} <span class="Apple-converted-space">       </span></span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function getAccel(){</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>console.log("inside perms function");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>DeviceMotionEvent.requestPermission().then(response =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (response == 'granted') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>window.addEventListener('deviceorientation',(event) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>event.alpha = 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>rotation_degrees = event.alpha;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>xtilt = event.gamma;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>ytilt = event.beta;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>xtilt *= 100;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>xtilt = Math.floor(xtilt);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>xtilt /= 100;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>ytilt *= 100;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>ytilt = Math.floor(ytilt);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>ytilt /= 100;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>xtilt = Math.min(Math.max(xtilt, -200), 200);</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>ytilt = Math.min(Math.min(ytilt, -20), 20);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>update();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;center&gt;&lt;div class = "button1 noselect" id="key4”&gt;&lt;/div&gt;&lt;/center&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;center&gt;&lt;div class = "button2 noselect" id="key3”&gt;&lt;/div&gt;&lt;/center&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;center&gt;&lt;div class = "button3 noselect" id="key2”&gt;&lt;/div&gt;&lt;/center&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;center&gt;&lt;div class = "button4 noselect" id="key1”&gt;&lt;/div&gt;&lt;/center&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;center&gt;&lt;p style ="color: white"&gt;September 3, 2026&lt;/p&gt;&lt;/center&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!--&lt;div class="indicatorDot noselect" style="left:30%; top:30%;"&gt;&lt;/div&gt;--&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div id="permsbutton" class="permsbutton" onclick="clicked()"&gt;&lt;h1 class="init"&gt;Tap Here to Play FMBend&lt;/h1&gt;&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- LINK TO JS FILES--&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script&gt;var website = “fmbend”;&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script src="/header/header.js"&gt;&lt;/script&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var dot;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var roundedpy;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var roundedpx;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var axispy;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var axispx = 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var pxNEW;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var range = 4;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var key1 = document.getElementById("key1");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var key2 = document.getElementById("key2");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var key3 = document.getElementById("key3");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var key4 = document.getElementById("key4");</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var colorTilt = 50;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const buttons = [key4, key3, key2, key1];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var osc1pitch;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var osc2pitch;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var osc3pitch;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var osc4pitch;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>key1.addEventListener("touchstart", () =&gt; {attack1(key1)});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>key1.addEventListener("touchend", () =&gt; {release1(key1)});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>key2.addEventListener("touchstart", () =&gt; {attack2(key2)});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>key2.addEventListener("touchend", () =&gt; {release2(key2)});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>key3.addEventListener("touchstart", () =&gt; {attack3(key3)});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>key3.addEventListener("touchend", () =&gt; {release3(key3)});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>key4.addEventListener("touchstart", () =&gt; {attack4(key4)});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>key4.addEventListener("touchend", () =&gt; {release4(key4)});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const gainNode1 = new Tone.Gain(0).toDestination();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const osc1 = new Tone.Oscillator(440, "triangle").connect(gainNode1).start();</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const gainNode2 = new Tone.Gain(0).toDestination();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const osc2 = new Tone.Oscillator(440, "triangle").connect(gainNode2).start();</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const gainNode3 = new Tone.Gain(0).toDestination();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const osc3 = new Tone.Oscillator(440, "triangle").connect(gainNode3).start();</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const gainNode4 = new Tone.Gain(0).toDestination();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const osc4 = new Tone.Oscillator(440, "triangle").connect(gainNode4).start();</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>var flags = [0, 0, 0, 0, 0, 0];</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function attack1(keyNum) {flags[6] = 1; gainNode1.gain.rampTo(1, 0.5);}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function release1(keyNum) {flags[6] = 0; gainNode1.gain.rampTo(0, 0.5);}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function attack2(keyNum) {flags[5] = 1; gainNode2.gain.rampTo(1, 0.5);}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function release2(keyNum) {flags[5] = 0; gainNode2.gain.rampTo(0, 0.5);}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function attack3(keyNum) {flags[4] = 1; gainNode3.gain.rampTo(1, 0.5);}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function release3(keyNum) {flags[4] = 0; gainNode3.gain.rampTo(0, 0.5);}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function attack4(keyNum) {flags[3] = 1; gainNode4.gain.rampTo(1, 0.5);}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function release4(keyNum) {flags[3] = 0; gainNode4.gain.rampTo(0, 0.5);}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>////////////////////////////////////////////////////////////////////////</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// // Create a reverb effect</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// const reverb = new Tone.Reverb({</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// <span class="Apple-converted-space">    </span>decay: 1000, // Adjust decay time as needed</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// <span class="Apple-converted-space">    </span>wet: 0.5 // Adjust wetness (mix) of the effect</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// }).toDestination(); // Connect the reverb effect to the audio output</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// // Connect oscillators to the reverb effect</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// gainNode1.connect(reverb);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// gainNode2.connect(reverb);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// gainNode3.connect(reverb);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// gainNode4.connect(reverb);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>//Create a delay effect</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const delay = new Tone.FeedbackDelay({</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>delayTime: 0.1,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>feedback: 0.3,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>wet: 0.5</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}).toDestination();</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>gainNode1.connect(delay);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>gainNode2.connect(delay);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>gainNode3.connect(delay);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>gainNode4.connect(delay);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/////////////////////////////////////////////////////////////////////////////</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function update() {</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>xtiltPOS = xtilt + 20;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>/*</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>dot = document.getElementsByClassName("indicatorDot")[0];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>dot.style.left = xtiltPOS + "%";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>*/</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// colorTilt = xtiltPOS;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// for (let i = 0; i &lt; buttons.length; i++) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">    </span>if (flags[i] == 0) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">        </span>buttons[i].style.backgroundColor = "hsl(260, " + colorTilt + "%, 50%)";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">    </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">        </span>buttons[i].style.backgroundColor = 'white';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const hues = [0, 40, 60, 120, 240, 280, 320];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// for (let i = 0; i &lt; buttons.length; i++) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">    </span>let color;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">    </span>if (flags[i] == 0) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">        </span>// Calculate hue index based on xtilt position</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">        </span>let hueIndex = Math.floor((xtiltPOS + 20) / 40); // Assuming 40 degrees for each color</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">        </span>// Ensure hue index stays within valid range</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">        </span>hueIndex = hueIndex &lt; 0 ? 0 : (hueIndex &gt;= hues.length ? hues.length - 1 : hueIndex);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">        </span>// Get hue value based on index</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">        </span>let hue = hues[hueIndex];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">        </span>// Set the button's background color</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">        </span>color = `hsl(${hue}, 92%, 38%)`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">    </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">        </span>// If the button is pressed, set background color to white</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">        </span>color = 'white';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// <span class="Apple-converted-space">    </span>buttons[i].style.backgroundColor = color;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// }</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">   </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>for (let i = 0; i &lt; buttons.length; i++) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>buttons[i].addEventListener("touchstart", () =&gt; { buttons[i].style.backgroundColor = 'white' });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>buttons[i].addEventListener("touchend", () =&gt; { buttons[i].style.backgroundColor = '' }); // Resets to original color</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc1pitch = xtilt + 233.08*2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc2pitch = xtilt + 261.63*2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc3pitch = xtilt + 311.13*2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc4pitch = xtilt + 349.23*2;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc1.frequency.value = osc1pitch;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc2.frequency.value = osc2pitch;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc3.frequency.value = osc3pitch;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc4.frequency.value = osc4pitch;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc1vol = -(ytilt + 20);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc2vol = -(ytilt + 20);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc3vol = -(ytilt + 20);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc4vol = -(ytilt + 20);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc1.volume.value = osc1vol</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc2.volume.value = osc2vol</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc3.volume.value = osc3vol</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>osc4.volume.value = osc4vol</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/////////////////////////////////////////////////////////////////////////////</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
